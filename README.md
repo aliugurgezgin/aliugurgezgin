@@ -26,8 +26,8 @@ Web geliştirme ve ESP32 ile gömülü sistemler üzerine projeler yapıyorum.
 | Proje | Açıklama | Teknolojiler |
 |---|---|---|
 | **[Akıllı Fırın ve Baca Güvenlik Sistemi](https://github.com/aliugurgezgin/firin-guvenlik)** | Fabrika ve kazan daireleri için gaz/duman takibi, çalışan rozeti, uzaktan alarm | ESP32, MQ-7, ntfy |
-| **[Tarif Defteri](https://tarifdefteri.pro)** | Dolaptaki malzemelere göre tarif öneren site, yapay zekâ destekli | WordPress, PHP, Gemini API |
-| **QR Menü** | Restoranlar için QR kodla açılan dijital menü | HTML, CSS, JavaScript |
+| **[Tarif Defteri](https://github.com/aliugurgezgin/tarif-defteri)** · [canlı site](https://tarifdefteri.pro) | Dolaptaki malzemelere göre tarif öneren site, yapay zekâ destekli | WordPress, PHP, Gemini API |
+| **[Web Çalışmaları](https://github.com/aliugurgezgin/web-calismalari)** · [canlı](https://aliugurgezgin.github.io/web-calismalari/) | HTML öğrenirken yaptığım 3 site: DGS takip, klima servisi, spor blogu | HTML, CSS, JavaScript |
 
 ## 📜 Sertifikalar
 
@@ -35,4 +35,4 @@ BTK Akademi: Kotlin ile Android · JavaScript Temelleri · HTML5 ile Web Gelişt
 
 ## 📫 İletişim
 
-aliugurgeznin104@gmail.com
+aliugurgezgin104@gmail.com · [LinkedIn](LINKEDIN_LINKIN)
