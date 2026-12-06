@@ -35,4 +35,4 @@ BTK Akademi: Kotlin ile Android · JavaScript Temelleri · HTML5 ile Web Gelişt
 
 ## 📫 İletişim
 
-[aliugurgeznin104@gmail.com] · [LinkedIn](LINKEDIN_LINKIN)
+aliugurgeznin104@gmail.com
